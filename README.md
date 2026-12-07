@@ -30,4 +30,5 @@ Best model: XGBoost
 XGBoost achieved an R² score of 92.30%.
 
 4. Conclusion
+5. 
 The project successfully predicts flight ticket prices using machine learning regression algorithms. After comparing seven models, XGBoost achieved the highest R² score of 92.30%. The analysis identified airline, number of stops, journey duration, source and destination as important factors influencing ticket prices.
